@@ -68,7 +68,7 @@ void loop() {
   motion_val = digitalRead(motionPin);
   if (motion_val == HIGH) {
     if (old_motion == LOW) {
-      Serial.println("Motion detected");
+      Serial.println("--Motion detected--");
       old_motion = HIGH;
     }
   } 
@@ -113,7 +113,7 @@ void loop() {
       if (millis() - when_uncovered > 1000 && when_uncovered != 0) {
         ultrasonic_covered = false;
         passing = false;
-        Serial.println("Train passed");
+        Serial.println("**Train passed**");
         Serial.print("Ultrasonic covered for (millis):");
         Serial.println(duration_covered_us);
 
